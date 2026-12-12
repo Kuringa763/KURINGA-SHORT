@@ -125,7 +125,7 @@ app.post('/shorten', (req, res) => {
   links[slug] = destination.href;
   saveLinks(links);
 
-  res.json({shortUrl: 'http://127.0.0.1:' + PORT + '/' + slug});
+  res.json({shortUrl: 'https://kuringa-short.onrender.com/' + slug});
 });
 
 app.get('/:slug', (req, res) => {
